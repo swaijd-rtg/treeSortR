@@ -32,3 +32,7 @@ Cheong Xin Chan [2], Debashish Bhattacharya [1] , Advisors
 1 Department of Ecology, Evolution, and Natural Resources and Institute of Marine and Coastal Science, Rutgers University, New Brunswick, NJ 08901, USA.
 
 2 The University of Queensland, Institute for Molecular Bioscience, and ARC Centre of Excellence in Bioinformatics, Brisbane, QLD 4072, Australia.
+
+--------
+
+Now archived, this R/Bioconductor project is a timestamped testament of how much R/Bioconductor w/ C/C++ I could teach myself/learn as a Bioinformaticist @ Rutgers (2012-2014).
